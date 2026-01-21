@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Flask Auth System{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 text-center">
+        <h1 class="mb-4">Welcome to Flask Authentication System</h1>
+        <p class="lead mb-4">
+            A secure user authentication system built with Flask, featuring registration, 
+            login, password hashing, and session management.
+        </p>
+        
+        <div class="row mt-5">
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title">For New Users</h3>
+                        <p class="card-text">Create a new account to access all features.</p>
+                        <a href="{{ url_for('register') }}" class="btn btn-primary">Register Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title">Existing Users</h3>
+                        <p class="card-text">Login to your existing account.</p>
+                        <a href="{{ url_for('login') }}" class="btn btn-success">Login</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-5">
+            <h4>Features:</h4>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">✔ Secure password hashing</li>
+                <li class="list-group-item">✔ Session-based authentication</li>
+                <li class="list-group-item">✔ Form validation</li>
+                <li class="list-group-item">✔ SQLite database</li>
+                <li class="list-group-item">✔ Responsive design</li>
+            </ul>
+        </div>
+    </div>
+</div>
+{% endblock %}
